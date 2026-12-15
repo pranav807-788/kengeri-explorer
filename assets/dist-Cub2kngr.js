@@ -1,0 +1,1 @@
+async function e(e){if(!window?.google?.maps?.importLibrary)throw Error(`google.maps.importLibrary is not installed.`);return await google.maps.importLibrary(e)}export{e as t};
